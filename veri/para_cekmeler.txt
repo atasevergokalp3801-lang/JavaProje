@@ -1,0 +1,1 @@
+id;saticiId;tarih;tutar

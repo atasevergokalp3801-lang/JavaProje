@@ -1,0 +1,1 @@
+id;musteriId;ilanId;urunPuani;saticiPuani;tarih;yorum

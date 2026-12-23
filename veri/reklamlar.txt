@@ -1,0 +1,4 @@
+id;konum;baslik;metin;link;resim;yayinda;sahipId;durum;redNedeni
+R4;SOL;Marmara Üniversitesi;Siber Güvenlik Mühendisliği;https://sgm-teknoloji.marmara.edu.tr/;R4-1798057052009.png;EVET;S2;YAYINDA;
+R5;SOL;Kazım Yıldız;Prof. Dr. Kazım YILDIZ;https://avesis.marmara.edu.tr/kazim.yildiz/egitim;R5-1798057222765.jpg;EVET;S2;YAYINDA;
+R6;SOL;Damla MENGÜŞ;Arş. Gör. Damla MENGÜŞ;https://avesis.marmara.edu.tr/14920;R6-1798057320164.jpg;EVET;S2;YAYINDA;

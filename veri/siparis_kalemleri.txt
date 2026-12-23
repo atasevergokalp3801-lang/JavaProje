@@ -1,0 +1,1 @@
+altSiparisId;ilanId;adet;birimFiyat

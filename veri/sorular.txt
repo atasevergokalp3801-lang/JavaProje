@@ -1,0 +1,1 @@
+id;musteriId;ilanId;tarih;soru;cevap

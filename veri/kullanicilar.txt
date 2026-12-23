@@ -1,0 +1,6 @@
+rol;id;ad;eposta;sifre;adres;magaza;bakiye;askida
+SATICI;S1;Gökalp ATASEVER;gokalp@sgm.com;pbkdf2$Ke2xUoJyg05mlKOAhzc8ZQ==$b1HX8ki5IT8FtVeshyDvwJUlFqshaIC9tbS1l27kojo=;;TeknoShop;0.0;HAYIR
+SATICI;S2;Ahmet AYGÜN;ahmet@sgm.com;pbkdf2$/o4FEze0+ZdtkHS4mBqrrA==$Zjj2I3RNmcaqOyzcBrmiTm7lkBwOZOeo4dOLiVJdiMM=;;MouseDünyası;0.0;HAYIR
+SATICI;S3;Eray ÖZDEMİR;eray@sgm.com;pbkdf2$YZVn1tfjTcAQmsXoMXG54Q==$vsY+w7LzIVcXFofgPNZecHKKwxOfdQToimQuqP3jjUI=;;Ev ve Yaşam;0.0;HAYIR
+MUSTERI;M1;Damla MENGÜŞ;damla@sgm.com;pbkdf2$PNtLP9vswwd7Kk5xXA+eGA==$mM6qRUAT9bKhojF2PZ49ZurpGjnvLBwC0H6hXQu4OfM=;Moda Caddesi No 10, Kadıköy, İstanbul;;;HAYIR
+ADMIN;A1;Proje YÖNETİCİSİ;proje@sgm.com;pbkdf2$JueGvd38iNrlqLCELmcaww==$9F70tLiKMQ7SjVJuenLr+szLB0ic3kJd1QvZn/B29Xw=;;;;HAYIR

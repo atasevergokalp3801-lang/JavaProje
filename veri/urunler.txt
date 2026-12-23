@@ -1,0 +1,9 @@
+id;ad;marka;kategori;resim;aciklama
+101;Kablosuz Mouse;Pinta;Elektronik;101-1798056846970.jpg;2,4 GHz kablosuz bağlantılı, sessiz tıklamalı mouse. Tek pille çalışır.
+102;Mekanik Klavye;Pinta;Elektronik;102-1798056856122.jpg;Türkçe Q dizilimli, mavi aydınlatmalı mekanik klavye.
+103;Kulaküstü Kulaklık;Sesli;Elektronik;103-1798056867644.jpg;Katlanabilen, mikrofonlu kulaküstü kulaklık.
+104;Pamuklu Tişört;Dokuma;Giyim;104-1798056932958.jpg;Yüzde yüz pamuk, bisiklet yaka, unisex tişört.
+105;Kapüşonlu Sweatshirt;Dokuma;Giyim;105-1798056918432.jpg;İçi yumuşak dokulu, kanguru cepli sweatshirt.
+106;Seramik Kupa;Kilden;Ev;106-1798056878250.jpg;330 ml, el yapımı görünümlü seramik kupa.
+107;Masa Lambası;Işıltı;Ev;107-1798056885742.jpg;Boynu ayarlanabilen, LED ampulle uyumlu masa lambası.
+108;Java ile Programlama;Kampüs Yayın;Kitap;108-1798056899047.jpg;Yeni başlayanlar için örneklerle nesne yönelimli programlama.

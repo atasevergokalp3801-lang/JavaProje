@@ -1,0 +1,2 @@
+id;musteriId;ad;numara;bakiye;skt;silindi
+K1;M1;Günlük Kart;**** **** **** 3456;10000.0;12/30;HAYIR
