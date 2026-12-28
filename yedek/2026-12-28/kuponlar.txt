@@ -1,0 +1,1 @@
+id;kod;musteriId;tur;deger;enAzTutar;sonGun;siparisId

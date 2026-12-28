@@ -1,0 +1,3 @@
+id;musteriId;ilanId;urunPuani;saticiPuani;tarih;yorum
+Y1;M3;I14;5;5;28.12.2026 01:18;Çok beğendim
+Y2;M3;I26;1;1;28.12.2026 01:19;Çok kötüydü, iade

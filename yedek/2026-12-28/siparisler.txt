@@ -1,0 +1,3 @@
+id;musteriId;tarih;odeme;adres;kargo;hizmetBedeli;indirim;kuponKodu
+1001;M3;28.12.2026 01:14;TEKSEFER:1111;Mimar Sinan Kyk  Maltepe İstanbul;0.0;0.0;0.0;
+1002;M3;28.12.2026 01:35;KAPIDA;Mimar Sinan Kyk  Maltepe İstanbul;39.9;79.9;0.0;

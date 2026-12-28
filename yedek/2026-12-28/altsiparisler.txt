@@ -1,0 +1,4 @@
+id;siparisId;saticiId;durum;teslimTarihi;iadeSebebi;iadeKargoKodu;iadeRetNedeni
+1001-1;1001;S4;TESLIM_EDILDI;28.12.2026 01:17;;;
+1001-2;1001;S5;IADE_REDDEDILDI;28.12.2026 01:19;Ürün açıklamadaki gibi değil. ÇOK KÖTÜ;SGM822397425;ÜRÜN GÜZEL
+1002-1;1002;S4;HAZIRLANIYOR;;;;

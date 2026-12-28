@@ -1,0 +1,10 @@
+rol;id;ad;eposta;sifre;adres;magaza;bakiye;askida;silindi;telefon;tcSonDort;magazaDurumu;magazaRetNedeni
+SATICI;S1;Gökalp ATASEVER;gokalp@sgm.com;pbkdf2$Vdj0ZOITF3unDCqkv3j8Ww==$UO2PGD+VP54aTgeMmW41TCKVy/6MyQg4rlQXV3co3L8=;;TeknoShop;0.0;HAYIR;HAYIR;;;YAYINDA;
+SATICI;S2;Ahmet AYGÜN;ahmet@sgm.com;pbkdf2$QqEDx67inJZzKpf8Mf0Lqg==$0+BGZ+v8u4MuUifcIsso8JJvkUlJpKarL2uendveJHk=;;MouseDünyası;0.0;HAYIR;HAYIR;;;YAYINDA;
+SATICI;S3;Eray ÖZDEMİR;eray@sgm.com;pbkdf2$zzFcQELDzWxiB21P4TAlnw==$oUNt2zPqfrHzE/+AbyerBb/KOmNs19qLUiGBK6rYUFw=;;Ev ve Yaşam;0.0;HAYIR;HAYIR;;;YAYINDA;
+MUSTERI;M1;Damla MENGÜŞ;damla@sgm.com;pbkdf2$9DCtNoZHqVDGRhdsZ/pjqA==$JZABbnfhaLH9gD3eLSXbbc6WfnrE894p4Vny7ERpocE=;Moda Caddesi No 10, Kadıköy, İstanbul;;;HAYIR;HAYIR;;;;
+ADMIN;A1;Proje YÖNETİCİSİ;admin;pbkdf2$by4evsE2vW5kmvRNzftvlA==$BluHhC6B4PTrjT37Gd5UYI5+uOh1lJLPb5tIvibLUYU=;;;;HAYIR;HAYIR;;;;
+SATICI;S4;Gökalp ATASEVER;gokalpatasever0138@gmail.com;pbkdf2$2al0DwTn/3SrvPNKwA0jgw==$AL6hRRjEIFqbTtnQKdn/YkHczvqE+7nuMy+2azdbAag=;;GökalpStore;0.0;HAYIR;HAYIR;0555 085 38 01;0146;YAYINDA;
+SATICI;S5;Ahmet AYGÜN;ahmetaygun7467@gmail.com;pbkdf2$O/QSWX1KcYswS/3AYDgFxw==$BKUlenbDnEvWn1eCkblyJEWGfofipKwkUxhH0YL/Meg=;;AhmetStore;0.0;HAYIR;HAYIR;0537 888 74 67;0146;YAYINDA;
+MUSTERI;M2;Marmara ÜNİVERSİTESİ;ycanyaren@gmail.com;pbkdf2$+HRLZX0Weg84Ltf7RQLxMA==$iqy2c6BJkzVTpI3CH+WwEuT1WK9x+c0cTrb7e2e77pU=;aaa;;;HAYIR;HAYIR;;;;
+MUSTERI;M3;Belinay ATASEVER;atasevergokalp3801@gmail.com;pbkdf2$nOm8/SjoKr0scBQdNagT8A==$hcfO5k7sTnELacJxjM8haJE+qEl1R4RyYkrEVXR553k=;Mimar Sinan Kyk  Maltepe İstanbul;;;HAYIR;HAYIR;;;;

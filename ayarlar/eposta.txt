@@ -1,0 +1,6 @@
+# Yonetim panelindeki Mail sekmesinden doldurulur. Bos ise site mail gonderemez.
+gonderen=atasevergokalp3801@gmail.com
+uygulamaSifresi=jcikcozszflpunrr
+
+sunucu=smtp.gmail.com
+port=465

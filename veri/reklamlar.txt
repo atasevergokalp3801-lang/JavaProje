@@ -1,4 +1,7 @@
 id;konum;baslik;metin;link;resim;yayinda;sahipId;durum;redNedeni
-R4;SOL;Marmara Üniversitesi;Siber Güvenlik Mühendisliği;https://sgm-teknoloji.marmara.edu.tr/;R4-1798057052009.png;EVET;S2;YAYINDA;
-R5;SOL;Kazım Yıldız;Prof. Dr. Kazım YILDIZ;https://avesis.marmara.edu.tr/kazim.yildiz/egitim;R5-1798057222765.jpg;EVET;S2;YAYINDA;
-R6;SOL;Damla MENGÜŞ;Arş. Gör. Damla MENGÜŞ;https://avesis.marmara.edu.tr/14920;R6-1798057320164.jpg;EVET;S2;YAYINDA;
+R3;SOL;KAZIM YILDIZ;Prof. Dr. Kazım Yıldız;https://www.linkedin.com/in/kaz%C4%B1m-y%C4%B1ld%C4%B1z-918bb2a8/;R3-1798407822004.jpg;EVET;M2;YAYINDA;
+R4;SOL;DAMLA MENGÜŞ;Arş. Gör. Damla Mengüş;https://www.linkedin.com/in/damla-meng%C3%BC%C5%9F-560b2912b/;R4-1798407898343.jpg;EVET;M2;YAYINDA;
+R5;SOL;ÖNDER DEMİR;Prof. Dr. Önder Demir;https://www.linkedin.com/in/%C3%B6nder-demir-046448115/;R5-1798408034595.jpg;EVET;M2;YAYINDA;
+R6;SOL;ALİ SARIKAŞ;Dr. Öğr. Üyesi Ali Sarıkaş;https://www.linkedin.com/in/ali-sarikas/?skipRedirect=true;R6-1798408381221.png;EVET;M2;YAYINDA;
+R7;SOL;NEŞE ÖZDEMİR;Dr. Öğr. Üyesi Neşe Özdemir;https://www.linkedin.com/in/ne%C5%9Fe-%C3%B6zdemir-6b8440315/;R7-1798408514488.jpg;EVET;M2;YAYINDA;
+R8;SOL;ZİYA ANIL ŞEN;Arş. Gör. Ziya Anıl Şen;https://www.linkedin.com/in/ziya-an%C4%B1l-%C5%9Fen-a538762a3/;R8-1798408609549.jpg;EVET;M2;YAYINDA;

@@ -1,0 +1,19 @@
+id;ad;marka;kategori;resim;aciklama
+101;Kablosuz Mouse;Pinta;Elektronik;101-1798407082299.jpg;2,4 GHz kablosuz bağlantılı, sessiz tıklamalı mouse. Tek pille çalışır.
+102;Mekanik Klavye;Pinta;Elektronik;102-1798407105741.jpg;Türkçe Q dizilimli, mavi aydınlatmalı mekanik klavye.
+103;Kulaküstü Kulaklık;Sesli;Elektronik;103-1798407091189.jpg;Katlanabilen, mikrofonlu kulaküstü kulaklık.
+104;Pamuklu Tişört;Dokuma;Giyim;104-1798407232471.jpg;Yüzde yüz pamuk, bisiklet yaka, unisex tişört.
+105;Kapüşonlu Sweatshirt;Dokuma;Giyim;105-1798407238526.jpg;İçi yumuşak dokulu, kanguru cepli sweatshirt.
+106;Seramik Kupa;Kilden;Ev;106-1798407585635.jpg;330 ml, el yapımı görünümlü seramik kupa.
+107;Masa Lambası;Işıltı;Ev;107-1798407596267.jpg;Boynu ayarlanabilen, LED ampulle uyumlu masa lambası.
+108;Java ile Programlama;Kampüs Yayın;Kitap;108-1798407111415.jpg;Yeni başlayanlar için örneklerle nesne yönelimli programlama.
+109;MousePad;Marun;Elektronik;109-1798407122498.jpg;90x40 CM GENİŞ YÜZEY: Klavye ve mouse için tek ve geniş masa alanı sağlayarak gaming, bilgisayar ve çalışma kullanımında hareket özgürlüğünü destekler.
+110;Üçlü Priz;Marun;Elektronik;110-1798407132343.jpg;5 metre üçlü priz
+111;Tükenmez Kalem 12'li Set;Marun;Elektronik;111-1798407138898.jpg;
+112;Mekaniksiz Klavye;Marun;Elektronik;112-1798407149109.jpg;Düz mekanik olmayan klavye
+113;MARMARA Sweatshirt;Marun;Giyim;113-1798407252497.jpg;%90 Pamuk % 10 Polyester dokusu ile gün boyu rahatlık sunan bu sweatshirt, hem antrenman öncesi hem de sonrası sana özgürlüğü hissettiriyor. Oversize kesimiyle hem sahada hem günlük yaşamda bir adım önde ol!
+114;MARMARA Siber Güvenlik Şapka;Marun;Giyim;114-1798407261498.jpg;MARMARA Siber Güvenlik Baskılı Şapka
+115;MARMARA Tshirt;Marun;Giyim;115-1798407267650.jpg;100% pamuk Genç - yetişkin için uygundur Benzer renklerle bir arada ters çevirerek yıkayın ve kurutun, sıvı deterjan kullanmanız önerilir
+116;Polo Yaka Tshirt;Marun Classics;Giyim;116-1798407274964.jpg;Yaka Tipi Düğmeli Polo Yaka
+117;Erkek Kaban;Marun Classics;Giyim;117-1798407283547.jpg;Generik Rahat Kesim Erkek Dolgulu Yünlü Kaban Bu erkek kışlık ceketi, kışın daha soğuk günlerde sıcaklığı korumak için yastıklı döşeme konstrüksiyonu ile yumuşak termal hissi birleştirir. Erkek puf ceket, dolgulu kışlık manto ve kapüşonlu parka, kazak veya temel üstler üzerinde kolay giymek için rahat, bol bir kalıp kullanır ve günlük kullanım, işe gidip gelme ve dış mekan rutinleri için rahat bir örtü sunar
+118;Kadın Kaban;Marun Classics;Giyim;118-1798407289258.jpg;Generik Rahat Kesim Kadın Dolgulu Yünlü Kaban Bu erkek kışlık ceketi, kışın daha soğuk günlerde sıcaklığı korumak için yastıklı döşeme konstrüksiyonu ile yumuşak termal hissi birleştirir. Erkek puf ceket, dolgulu kışlık manto ve kapüşonlu parka, kazak veya temel üstler üzerinde kolay giymek için rahat, bol bir kalıp kullanır ve günlük kullanım, işe gidip gelme ve dış mekan rutinleri için rahat bir örtü sunar
